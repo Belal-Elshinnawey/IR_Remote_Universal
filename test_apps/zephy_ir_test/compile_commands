@@ -1,0 +1,5 @@
+source .venv/bin/activate
+west build -b esp32s3_devkitc/esp32s3/procpu
+west flash --esp-device /dev/ttyACM0
+sudo chmod a+rw /dev/ttyACM0
+west espressif monitor --port /dev/ttyACM0
